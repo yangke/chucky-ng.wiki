@@ -66,7 +66,7 @@ optional arguments:
     -q, --quiet           Be quiet during processing.
     
     
-To got a quick start, please see [A Quick Start Example](https://github.com/yangke/chucky-ng/wiki/A-Quick-Start-Example).
+To get a quick start, please see [A Quick Start Example](https://github.com/yangke/chucky-ng/wiki/A-Quick-Start-Example).
 
 For the orginal idea, you can refer to [Chucky: Exposing Missing Checks in Source Code for Vulnerability Discovery](http://user.informatik.uni-goettingen.de/~fyamagu/pdfs/2014-oakland.pdf)
  Fabian Yamaguchi, Christian Wressnegger, Hugo Gascon, and K. Rieck
