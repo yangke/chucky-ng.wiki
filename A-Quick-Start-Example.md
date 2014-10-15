@@ -1,5 +1,6 @@
-A Quick Start Example.
---
+>A Quick Start Example.
+>--
+
 Suppose we are the planning to analyse the code of image processing library LibPNG(version 1.2.44).
 Download and extract the the source code of libPNG.
 
